@@ -1,0 +1,15 @@
+# Gmail API credentials
+credentials.json
+token.pkl
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# IDE / System files
+.vscode/
+.idea/
+.DS_Store
